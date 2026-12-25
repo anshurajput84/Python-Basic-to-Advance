@@ -1,0 +1,7 @@
+def check_vote_eligibility(age):
+    if age>=18:
+        return("Eligible to  vote")
+    else:
+        return("Not Eligible to Vote")
+age=int(input("Enter the age"))
+print(check_vote_eligibility(age))
