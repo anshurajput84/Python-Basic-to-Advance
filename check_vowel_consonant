@@ -1,0 +1,10 @@
+def check_vowel_consonant(char):
+    match char.lower():
+        case 'a' | 'e'|'i'|'o'|'u':
+            return "vowel"
+        case _:
+            return "consonant"
+char=input("Enter a char")
+print(check_vowel_consonant(char))
+    
+    
